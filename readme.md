@@ -6,10 +6,12 @@ Refresher is a Commodore 64 utility for standard 35-track Commodore 1541 disks. 
 
 ## Use
 
+A precompiled version is available at [`build/refresher.prg`](build/refresher.prg). Load and run it on a C64 or in VICE with true drive emulation enabled.
+
 The program detects drives 8 and 9 at startup. Press **F1** to start drive 8, **F3** to start drive 9, or **Q** to quit. You can start either drive while the other is running; the program alternates between them one sector at a time.
 
 Each drive has its own progress and error display. The result stays visible after the drive finishes, and you can press its function key to run it again. A write-protected disk stops only its own refresh.
 
 ## Build
 
-On Windows, run `build\build.cmd` with `mospeed.cmd` on your `PATH`. The script compiles [`src/refresher.bas`](src/refresher.bas) into `build\refresher.prg`. Load and run the PRG on a C64 or in VICE with true drive emulation enabled.
+On Windows, run `build\build.cmd` with `mospeed.cmd` on your `PATH`. The script compiles [`src/refresher.bas`](src/refresher.bas) into `build\refresher.prg`.
